@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@11.29.0",
+  "packageManager": "pnpm@12.24.0",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
@@ -25,8 +25,8 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.7",
     "@astrojs/node": "^11.0.2",
-    "@cloudflare/workers-types": "^4.20260701.1",
-    "better-sqlite3": "^12.8.0",
+    "@cloudflare/workers-types": "^5.0.0",
+    "better-sqlite3": "^13.0.0",
     "wrangler": "^4.169.0"
   }
 }
